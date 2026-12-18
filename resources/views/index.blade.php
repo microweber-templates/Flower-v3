@@ -111,6 +111,27 @@
         font-size: 14px;
         font-weight: 600;
     }
+    .flower-burger {
+        display: none;
+        align-items: center;
+        justify-content: center;
+        width: 36px;
+        height: 36px;
+        padding: 0;
+        border: 0;
+        background: transparent;
+        color: #ff2359;
+    }
+    .flower-burger svg {
+        width: 22px;
+        height: 22px;
+        fill: currentColor;
+    }
+    .flower-nav a[href="#about"] {
+        display: inline-block;
+        max-width: 3.4em;
+        line-height: 1.15;
+    }
     .flower-hero {
         background: #000;
         padding: 64px 0 0;
@@ -420,6 +441,21 @@
         color: #888;
         font-size: 13px;
     }
+    @media (min-width: 1024px) {
+        .flower-first {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        .flower-first .flower-hero {
+            flex: 1 1 auto;
+            display: flex;
+            flex-direction: column;
+        }
+        .flower-first .flower-portraits {
+            margin-top: auto;
+        }
+    }
     @media (max-width: 991px) {
         .flower-wordmark {
             order: -1;
@@ -437,12 +473,33 @@
             gap: 8px;
         }
     }
+    @media (max-width: 767px) {
+        .flower-header-bar {
+            flex-wrap: nowrap;
+            gap: 8px;
+            padding: 10px 12px;
+        }
+        .flower-header nav {
+            display: none;
+        }
+        .flower-wordmark {
+            order: 0;
+            width: auto;
+            margin-right: auto;
+            text-align: left;
+            font-size: 22px;
+        }
+        .flower-burger {
+            display: inline-flex;
+        }
+    }
 </style>
 @endsection
 
 @section('content')
 
     <div class="flower-page">
+        <div class="flower-first">
         <header class="flower-header flower-on-dark">
             <div class="flower-header-bar">
                 <nav aria-label="Primary">
@@ -456,13 +513,13 @@
                 </nav>
                 <a class="flower-wordmark" href="#top">E-Learn</a>
                 <div class="flower-header-tools">
-                    <a class="flower-icon-btn" href="#courses" aria-label="Cart">
-                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm10 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM6.2 6h14.2l-1.6 8H8.1L6.2 6zM5.2 4 4.5 1.8H1.8V0h4l.8 2.4h15.6L20 14.2H7.4L5.2 4z"/></svg>
-                    </a>
                     <a class="flower-icon-btn" href="#subscribe" aria-label="Account">
                         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a4.5 4.5 0 1 0-4.5-4.5A4.5 4.5 0 0 0 12 12zm0 2c-4.1 0-7.5 2.2-7.5 5v2h15v-2c0-2.8-3.4-5-7.5-5z"/></svg>
                     </a>
                     <a class="flower-signup" href="#subscribe">Sign Up</a>
+                    <button class="flower-burger" type="button" aria-label="Menu" aria-expanded="false">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v2H3V6zm0 5h18v2H3v-2zm0 5h18v2H3v-2z"/></svg>
+                    </button>
                 </div>
             </div>
         </header>
@@ -485,6 +542,7 @@
                 <img src="{{ template_asset('img/elearn/student-3.png') }}" alt="">
             </div>
         </section>
+        </div>
 
         <section class="flower-logos" aria-label="Partners">
             <img src="{{ template_asset('img/elearn/logo-1.png') }}" alt="CONSULATE">
