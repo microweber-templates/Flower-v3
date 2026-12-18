@@ -37,6 +37,22 @@
     .flower-on-dark a {
         color: #fff;
     }
+    .flower-header a.flower-wordmark {
+        color: #ff2359;
+    }
+    .flower-header a.flower-signup,
+    .flower-mentor-meta h3 {
+        color: #161616;
+    }
+    .flower-mentor-meta p {
+        color: #8d8d8d;
+    }
+    .flower-page a.flower-btn {
+        color: #fff;
+    }
+    .flower-page a.flower-btn-ghost {
+        color: #111;
+    }
     .flower-header {
         background: #000;
         color: #fff;
