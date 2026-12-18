@@ -60,22 +60,23 @@
     .flower-header-bar {
         display: flex;
         align-items: center;
-        justify-content: space-between;
-        gap: 16px;
-        min-height: 78px;
-        padding: 12px 28px;
+        justify-content: flex-start;
+        gap: 22px;
+        min-height: 84px;
+        padding: 8px 182px;
     }
     .flower-nav {
         display: flex;
         flex-wrap: wrap;
-        gap: 18px;
+        align-items: center;
+        gap: 28px;
         margin: 0;
         padding: 0;
         list-style: none;
     }
     .flower-nav a {
         color: #fff;
-        font-size: 14px;
+        font-size: 16px;
     }
     .flower-wordmark {
         color: #ff2359;
@@ -87,7 +88,9 @@
         display: flex;
         align-items: center;
         gap: 14px;
+        margin-left: auto;
     }
+    .flower-header a.flower-icon-btn,
     .flower-icon-btn {
         display: inline-flex;
         align-items: center;
@@ -95,7 +98,7 @@
         width: 36px;
         height: 36px;
         border-radius: 999px;
-        color: #fff;
+        color: #ff2359;
     }
     .flower-icon-btn svg {
         width: 20px;
@@ -103,12 +106,17 @@
         fill: currentColor;
     }
     .flower-signup {
-        display: inline-block;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        box-sizing: border-box;
+        min-width: 126px;
+        height: 47px;
         background: #fff;
         color: #111;
         border-radius: 999px;
-        padding: 8px 16px;
-        font-size: 14px;
+        padding: 0 22px;
+        font-size: 16px;
         font-weight: 600;
     }
     .flower-burger {
@@ -129,8 +137,8 @@
     }
     .flower-nav a[href="#about"] {
         display: inline-block;
-        max-width: 3.4em;
-        line-height: 1.15;
+        max-width: 48px;
+        line-height: 1.45;
     }
     .flower-hero {
         background: #000;
@@ -138,10 +146,10 @@
     }
     .flower-hero h1 {
         color: #fff;
-        font-size: 56px;
+        font-size: 60px;
         font-weight: 700;
         letter-spacing: -0.03em;
-        line-height: 1.05;
+        line-height: 1.17;
         margin-bottom: 0;
     }
     .flower-hero p {
@@ -462,7 +470,6 @@
             width: 100%;
             text-align: center;
         }
-        .flower-hero h1,
         .flower-why h2,
         .flower-mentors h2,
         .flower-book h2,
@@ -474,23 +481,51 @@
         }
     }
     @media (max-width: 767px) {
+        .flower-header,
         .flower-header-bar {
-            flex-wrap: nowrap;
-            gap: 8px;
-            padding: 10px 12px;
+            min-height: 164px;
         }
-        .flower-header nav {
+        .flower-header-bar {
+            flex-wrap: wrap;
+            align-content: flex-start;
+            gap: 10px 12px;
+            padding: 18px 26px 14px;
+        }
+        .flower-header nav,
+        .flower-header nav a {
             display: none;
+            width: 0;
+            height: 0;
+            overflow: hidden;
         }
         .flower-wordmark {
             order: 0;
             width: auto;
-            margin-right: auto;
+            margin-right: 0;
             text-align: left;
-            font-size: 22px;
+            font-size: 28px;
+        }
+        .flower-header-tools {
+            order: 1;
+            margin-left: auto;
         }
         .flower-burger {
             display: inline-flex;
+            order: 2;
+            width: 56px;
+            height: 49px;
+            margin: 18px auto 0;
+            border: 1px solid #ff2359;
+            border-radius: 6px;
+            background: transparent;
+        }
+        .flower-hero h1 {
+            font-size: 60px;
+            line-height: 2.33;
+            text-align: center;
+            max-width: 335px;
+            margin-left: auto;
+            margin-right: auto;
         }
     }
 </style>
@@ -517,10 +552,10 @@
                         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a4.5 4.5 0 1 0-4.5-4.5A4.5 4.5 0 0 0 12 12zm0 2c-4.1 0-7.5 2.2-7.5 5v2h15v-2c0-2.8-3.4-5-7.5-5z"/></svg>
                     </a>
                     <a class="flower-signup" href="#subscribe">Sign Up</a>
-                    <button class="flower-burger" type="button" aria-label="Menu" aria-expanded="false">
-                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v2H3V6zm0 5h18v2H3v-2zm0 5h18v2H3v-2z"/></svg>
-                    </button>
                 </div>
+                <button class="flower-burger" type="button" aria-label="Menu" aria-expanded="false">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v2H3V6zm0 5h18v2H3v-2zm0 5h18v2H3v-2z"/></svg>
+                </button>
             </div>
         </header>
 
