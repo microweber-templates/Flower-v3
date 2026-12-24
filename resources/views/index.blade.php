@@ -532,6 +532,7 @@
 @endsection
 
 @section('content')
+<div class="edit" rel="content" field="content">
 
     <div class="flower-page">
         <div class="flower-first">
@@ -811,4 +812,5 @@
         </footer>
     </div>
 
+</div>
 @endsection
