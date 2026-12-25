@@ -594,7 +594,7 @@
                         <h2>Why Online<br>Learning Method</h2>
                     </div>
                     <div class="col-lg-6 text-lg-end">
-                        <p>Studying online teaches important time management skills, which makes it easier for you to find a good work-studt balance</p>
+                        <p>Studying online teaches important time management skills, which makes it easier for you to find a good work-study balance</p>
                         <a class="flower-btn" href="#courses">Get Started</a>
                     </div>
                 </div>
@@ -627,7 +627,7 @@
         <section class="flower-courses" id="courses">
             <div class="container">
                 <h2>We Provide Many Types Of Course</h2>
-                <p class="flower-lead">Price pattern glossy waistine ensemnle trend pumps petticoat sewing pretportrt value young availability original hondbong influence</p>
+                <p class="flower-lead">Choose from practical, project-based courses in design, marketing and development, taught by experienced mentors.</p>
                 <div class="flower-filters">
                     <span class="flower-btn">Popular</span>
                     <span class="flower-btn flower-btn-pale">Design</span>
@@ -640,7 +640,7 @@
                             <img src="{{ template_asset('img/elearn/course-1.png') }}" alt="">
                             <div class="flower-card-body">
                                 <h3>Marketing</h3>
-                                <p>Creative Business InstagramMode pumps inspiration skit consumer haiter limited imprint braiding.</p>
+                                <p>Creative Business InstagramGrow an engaged audience and turn followers into customers.</p>
                                 <div class="d-flex justify-content-between align-items-center">
                                     <span class="flower-price">$ 180.00</span>
                                     <a class="flower-btn flower-btn-ghost" href="#subscribe">Join Now</a>
@@ -653,7 +653,7 @@
                             <img src="{{ template_asset('img/elearn/course-2.png') }}" alt="">
                             <div class="flower-card-body">
                                 <h3>UI/UX</h3>
-                                <p>Basic Exploration For UI/UX DesignMode pumps inspiration skit consumer haiter limited imprint braiding.</p>
+                                <p>Basic Exploration For UI/UX DesignLearn research, wireframing and visual design from the ground up.</p>
                                 <div class="d-flex justify-content-between align-items-center">
                                     <span class="flower-price">$ 80.00</span>
                                     <a class="flower-btn flower-btn-ghost" href="#subscribe">Join Now</a>
@@ -666,7 +666,7 @@
                             <img src="{{ template_asset('img/elearn/course-3.png') }}" alt="">
                             <div class="flower-card-body">
                                 <h3>Web Development</h3>
-                                <p>Html and Cas From Zero To HeroMode pumps inspiration skit consumer haiter limited imprint braiding.</p>
+                                <p>HTML and CSS From Zero To HeroBuild responsive websites from your very first line of code.</p>
                                 <div class="d-flex justify-content-between align-items-center">
                                     <span class="flower-price">$ 110.00</span>
                                     <a class="flower-btn flower-btn-ghost" href="#subscribe">Join Now</a>
@@ -682,10 +682,10 @@
             <div class="container">
                 <div class="row align-items-center gy-4 mb-4">
                     <div class="col-lg-6">
-                        <h2>Meet Our<br>Proffessional Mentor</h2>
+                        <h2>Meet Our<br>Professional Mentors</h2>
                     </div>
                     <div class="col-lg-6 text-lg-end">
-                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Tincidunt amet sit placerat diam praesent pharetra at. Gravida ornare mauris pretium tortor, ac in nulla eleifend.</p>
+                        <p>Learn from working professionals who bring real project experience to every lesson and give personal feedback on your work.</p>
                         <a class="flower-btn" href="#mentors">View All</a>
                     </div>
                 </div>
@@ -695,7 +695,7 @@
                             <img src="{{ template_asset('img/elearn/mentor-1.png') }}" alt="">
                             <div class="flower-mentor-meta">
                                 <h3>Thomas Lynn</h3>
-                                <p>UI/UX DEsigner</p>
+                                <p>UI/UX Designer</p>
                             </div>
                         </article>
                     </div>
@@ -735,19 +735,19 @@
                 <div class="row align-items-center gy-4">
                     <div class="col-lg-6">
                         <h2>Book Our Course &amp;<br>Improve Your Skill.</h2>
-                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Tincidunt amet sit placerat diam praesent pharetra at. Gravida ornare mauris pretium tortor, ac in nulla eleifend.</p>
+                        <p>Pick a course, set your own schedule and build skills you can put to use straight away. Our team is happy to help you choose.</p>
                         <p><a class="flower-btn" href="#subscribe">Contact Us</a></p>
                         <div class="row gy-3 mt-4">
                             <div class="col-6">
                                 <div class="flower-stat">
                                     <strong>586K+ Student</strong>
-                                    <span>Lorem upsum dolor sit amet, consectetur adipiscing elit.</span>
+                                    <span>Learners around the world study with us every day.</span>
                                 </div>
                             </div>
                             <div class="col-6">
                                 <div class="flower-stat">
                                     <strong>250+ Course</strong>
-                                    <span>Lorem upsum dolor sit amet, consectetur adipiscing elit.</span>
+                                    <span>Courses across design, marketing and development.</span>
                                 </div>
                             </div>
                         </div>
@@ -765,7 +765,7 @@
         <section class="flower-subscribe-wrap" id="subscribe">
             <div class="container">
                 <div class="flower-subscribe flower-on-dark">
-                    <h2>Subscribe for Get Update Every<br>New Courses</h2>
+                    <h2>Subscribe to Get Updates on<br>New Courses</h2>
                     <p>586K Students daily learn with e-learning. Subscribe for new course</p>
                     <form class="flower-mail" action="#subscribe" method="get">
                         <input type="email" name="email" placeholder="Enter Your Email" aria-label="Email">
@@ -780,7 +780,7 @@
                 <div class="row gy-4">
                     <div class="col-md-3">
                         <h2>E-Learn</h2>
-                        <p>Venture customer niche market adopters monetization.</p>
+                        <p>Flexible online courses taught by professional mentors.</p>
                         <p>Follow Us</p>
                         <div class="flower-social">
                             <a href="#subscribe" aria-label="Facebook">f</a>
@@ -795,10 +795,10 @@
                         <a href="#about">Press Kit</a>
                     </div>
                     <div class="col-md-3">
-                        <h3>Resourse</h3>
+                        <h3>Resources</h3>
                         <a href="#courses">Blog</a>
                         <a href="#courses">Help Center</a>
-                        <a href="#courses">UX Reserch</a>
+                        <a href="#courses">UX Research</a>
                     </div>
                     <div class="col-md-3">
                         <h3>Product</h3>
